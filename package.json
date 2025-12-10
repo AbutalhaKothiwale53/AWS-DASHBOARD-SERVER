@@ -1,0 +1,25 @@
+{
+  "name": "aws-dashboard-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "cross-env AWS_PROFILE=dev-dashboard nodemon src/index.js",
+    "start": "cross-env AWS_PROFILE=dev-dashboard node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@aws-sdk/client-cost-explorer": "^3.943.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "winston": "^3.9.0"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "nodemon": "^3.1.11"
+  }
+}

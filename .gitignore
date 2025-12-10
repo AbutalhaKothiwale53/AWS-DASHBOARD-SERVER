@@ -1,0 +1,28 @@
+# Environment variables (NEVER commit)
+.env
+server/.env
+client/.env
+.env.local
+.env.*.local
+
+# AWS credentials
+.aws/
+credentials
+
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Build
+dist/
+dist-ssr/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+
+# OS
+.DS_Store
+*.log
+logs/
